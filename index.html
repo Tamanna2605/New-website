@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Recommendations</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="intro">
+    <h1>Discover Your Next Adventure</h1>
+    <p>Explore beaches, temples, and top destinations worldwide based on your preferences. Plan your perfect trip with our personalized recommendations!</p>
+  </section>
+
+  <section id="beaches">
+    <h2>Top Beaches</h2>
+    <div class="destination">
+      <img src="images/beach1.jpg" alt="Maldives">
+      <h3>Maldives</h3>
+      <p>Crystal-clear waters and white sandy beaches perfect for relaxation.</p>
+    </div>
+    <div class="destination">
+      <img src="images/beach2.jpg" alt="Bali">
+      <h3>Bali</h3>
+      <p>Tropical paradise with stunning sunsets and water sports.</p>
+    </div>
+  </section>
+
+  <section id="temples">
+    <h2>Famous Temples</h2>
+    <div class="destination">
+      <img src="images/temple1.jpg" alt="Angkor Wat">
+      <h3>Angkor Wat</h3>
+      <p>Historic and majestic temple complex in Cambodia.</p>
+    </div>
+    <div class="destination">
+      <img src="images/temple2.jpg" alt="Golden Temple">
+      <h3>Golden Temple</h3>
+      <p>Spiritual hub with stunning architecture and golden exterior.</p>
+    </div>
+  </section>
+
+  <section id="country-recommendation">
+    <h2>Explore by Country</h2>
+    <select id="country-select">
+      <option value="">Select a country</option>
+      <option value="japan">Japan</option>
+      <option value="italy">Italy</option>
+    </select>
+    <div id="country-destinations"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Travel Recommendations</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
